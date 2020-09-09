@@ -91,7 +91,7 @@ If you already used deemix on the machine where you want to install deemixrr, yo
 2. Create the `docker-compose.yaml`
 
 * Do yourself a favor, and change the passwords ...
-* `JobConfiguration__GetUpdatesRecurringJob=15 * * * *` cron expression. Defines how often updates get fetched from the deezer api.
+* `JobConfiguration__GetUpdatesRecurringJob=15 * * * *` cron expression. Defines how often updates get fetched from the deezer api. https://crontab.guru/
 * `PGID` group id of your user
 * `PUID` user id of your user
 * `/opt/deemixrr/deemix:/config/.config/deemix` mount deemix settings
@@ -148,4 +148,5 @@ services:
 * Add your artists and/or playlists
 
 4. Donate
+
 I would appreciate your donation. Just a single $ makes a difference. You can donate here: https://github.com/sponsors/TheUltimateC0der
