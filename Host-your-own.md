@@ -1,5 +1,5 @@
 # How to host your own deemixrr instance
-Since deemixrr uses docker for deployment, it is pretty easy to spin up an own instance.
+Since deemixrr uses docker for deployment, it is pretty easy to spin up your own instance.
 
 1. You need a config file for deemix
 
