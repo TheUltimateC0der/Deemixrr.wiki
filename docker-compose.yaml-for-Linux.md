@@ -14,8 +14,8 @@ services:
             - Hangfire__Username=Deemixrr
             - Hangfire__Workers=2
             # Configure the cron expression for your job
-            - JobConfiguration__GetUpdatesRecurringJob=15 * * * *
-            - JobConfiguration__SizeCalculatorRecurringJob=* 6 * * *
+            - JobConfiguration__GetUpdatesRecurringJob=0 2 * * *
+            - JobConfiguration__SizeCalculatorRecurringJob=0 12 * * *
             - Kestrel__EndPoints__Http__Url=http://0.0.0.0:5555
             # Use the id command in your shell to determine the ids
             - PGID=1234
