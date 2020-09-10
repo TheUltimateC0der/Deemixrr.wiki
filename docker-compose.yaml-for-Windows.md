@@ -39,7 +39,3 @@ services:
             # Persist the db files
             - C:\Software\deemixrr\mssql-data:/var/opt/mssql
 ```
-
-### What you need to change
-- Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure
-- Search for `THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE` and replace it with something more secure
