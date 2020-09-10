@@ -27,7 +27,7 @@ services:
             - mssql
         volumes:
             # Mount the deemix config files
-            - /opt/deemixrr/deemix:/config/.config/deemix
+            - /opt/deemixrr/deemix-config:/config/.config/deemix
             # Mount your media folder
             - /mnt/unionfs:/mnt/unionfs
     mssql:
@@ -37,5 +37,5 @@ services:
             - ACCEPT_EULA=Y
         volumes:
             # Persist the db files
-            - /opt/deemixrr/mssql:/var/opt/mssql
+            - /opt/deemixrr/mssql-data:/var/opt/mssql
 ```
