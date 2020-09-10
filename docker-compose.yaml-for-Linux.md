@@ -29,7 +29,7 @@ services:
             # Mount the deemix config files
             - /opt/deemixrr/deemix-config:/config/.config/deemix
             # Mount your media folder
-            - /mnt/unionfs:/mnt/unionfs
+            - /mnt/unionfs/Media/Audio:/mnt/unionfs
     mssql:
         image: microsoft/mssql-server-linux:latest
         environment:
