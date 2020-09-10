@@ -1,6 +1,6 @@
 ### Save this file as `config.json`
 
-```
+```json
 {
   "downloadLocation": "/mnt/unionfs/Media/Audio",
   "tracknameTemplate": "%tracknumber% - %title%",
