@@ -1,3 +1,5 @@
+### Save this file as `docker-compose.yaml`
+
 ```yaml
 version: '3'
 services:
@@ -5,10 +7,10 @@ services:
         image: theultimatecoder/deemixrr:latest
         environment:
             # Connectionstring for the database
-            - ConnectionStrings__DefaultConnection=server=mssql;uid=sa;pwd=H^yi4HtSY$rgd@ptd9PD6YN#dJni6HsNnG^kouXB62zcd4jQKAyw3hp3HcCA7Zp2qco6R&!oC%YzCV#!B5r@tWZerb6KB3NywiCzbeVy#Z6m#q6$Dq4WgFb2!o%vLV^T;database=Deemixrr;pooling=true
+            - ConnectionStrings__DefaultConnection=server=mssql;uid=sa;pwd=THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL;database=Deemixrr;pooling=true
             # Hangfire dashboard
             - Hangfire__DashboardPath=/autoloaderjobs
-            - Hangfire__Password=p2S3cVY6Yojkby9PYG3AbGPqVzbo8KLS
+            - Hangfire__Password=THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE
             - Hangfire__Username=Deemixrr
             - Hangfire__Workers=2
             # Configure the cron expression for your job
@@ -31,9 +33,13 @@ services:
     mssql:
         image: microsoft/mssql-server-linux:latest
         environment:
-            - SA_PASSWORD=H^yi4HtSY$rgd@ptd9PD6YN#dJni6HsNnG^kouXB62zcd4jQKAyw3hp3HcCA7Zp2qco6R&!oC%YzCV#!B5r@tWZerb6KB3NywiCzbeVy#Z6m#q6$Dq4WgFb2!o%vLV^T
+            - SA_PASSWORD=THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL
             - ACCEPT_EULA=Y
         volumes:
             # Persist the db files
             - C:\Software\deemixrr\mssql-data:/var/opt/mssql
 ```
+
+### What you need to change
+- Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure
+- Search for `THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE` and replace it with something more secure
