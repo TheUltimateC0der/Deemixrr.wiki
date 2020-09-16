@@ -12,7 +12,7 @@ This guide assumes you have docker and docker-compose already installed on your 
 2. Create your `docker-compose.yaml` in the folder you created
    1. For Windows use [[docker-compose.yaml for Windows|docker-compose.yaml for Windows]]
    2. For Linux use [[docker-compose.yaml for Linux|docker-compose.yaml for Linux]]
-   3. For Cloudbox use [[docker-compose.yaml for Cloudbox|docker-compose for Cloudbox]]
+   3. For Cloudbox use [[docker-compose.yaml for Cloudbox|docker-compose.yaml for Cloudbox]]
 
 3. Replace the placeholders in your `docker-compose.yaml`
    1. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure
