@@ -1,4 +1,4 @@
-== Save this file as docker-compose.yaml
+### Save this file as `docker-compose.yaml`
 
 ```yaml
 version: '3'
