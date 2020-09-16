@@ -9,7 +9,7 @@ services:
             - ConnectionStrings__DefaultConnection=server=mssql;uid=sa;pwd=THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL;database=Deemixrr;pooling=true
             # Hangfire dashboard
             - Hangfire__DashboardPath=/autoloaderjobs
-            - Hangfire__Password=CHANGETHISTOSOMETHINGYOUWANT
+            - Hangfire__Password=THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE
             - Hangfire__Username=Deemixrr
             - Hangfire__Workers=2
             # Configure the cron expression for your job
