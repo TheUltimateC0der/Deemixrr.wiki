@@ -17,7 +17,10 @@ This guide assumes you have docker and docker-compose already installed on your 
 3. Replace the placeholders in your `docker-compose.yaml`
    1. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure
    2. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE` and replace it with something more secure
-   3. Replace your paths
+   3. Additional for CloudBox Only:
+      1. Search and replace both instances of `YOURDOMAIN.COM` with your Cloudflare domain name
+      2. Search and replace `YOUREMAILADDRESS` with your Cloudflare email address
+   4. Replace your paths
       1. Windows
          1. Search and replace `C:\Software\deemixrr` with the dir you created in step 1
          1. Search and replace `C:\Music` with the dir where your music files should be stored
@@ -34,17 +37,23 @@ This guide assumes you have docker and docker-compose already installed on your 
 5. Start your instance
    1. Open a shell, type `docker-compose up` and hit enter
 
-6. Register yourself
+6. Cloudbox Only
+   1. Open Portainer and navigate to Containers
+   2. Open `deemixrr_deemixrr_1` and scroll down to Network. Select `Cloudbox` from Join Network and click Join Network
+   3. Open `deemixrr_mssql_1` and scroll down to Network. Select `Cloudbox` from Join Network and click Join Network
+   4. Restart both of the above containers starting with `deemixrr_mssql_1`
+
+7. Register yourself
    1. Open up your browser, and go to `http://{YOUR_SERVERS_IP}:5555`
    2. Type in your E-Mail and a SECURE password
    3. Submit the form
 
-7. Create a new folder
+8. Create a new folder
    1. On the left side, go to Folder -> Create
    2. ALWAYS use the path you mount your media to as a base path. Since we mount your music from the host to the path `/mnt/unionfs` inside the container, ALWAYS use this in front of your paths.
    3. Use `/mnt/unionfs/Artists` as a path, and whatever you want as a name for example
 
-8. Create an artist
+9. Create an artist
    1. On the left side, go to Artist -> Create
    2. Fill out whatever you want
    3. Select one of the folders you created
