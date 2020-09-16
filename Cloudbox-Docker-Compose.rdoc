@@ -27,13 +27,11 @@ services:
             # Use the id command in your shell to determine the ids
             - PGID=1234
             - PUID=1234
+            # Needed for reverseproxy
             - VIRTUAL_HOST=deemixrr.YOURDOMAIN.COM
             - VIRTUAL_PORT=5555
             - LETSENCRYPT_HOST=deemixrr.YOURDOMAIN.COM
             - LETSENCRYPT_EMAIL=YOUREMAILADDRESS
-        ports:
-            #remove this if you use something like nginx reverse-proxy
-            - 5555:5555
         depends_on:
             - mssql
         volumes:
