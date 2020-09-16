@@ -1,1 +1,3 @@
-Welcome to the Deemixrr wiki!
+# Welcome to the deemixrr wiki!
+
+You are welcome to contribute your knowledge!
