@@ -6,7 +6,7 @@ services:
     deemixrr:
         image: theultimatecoder/deemixrr:latest
         environment:
-            - Kestrel__EndPoints__Http__Url=http://0.0.0.0:5555
+            - Kestrel__EndPoints__Http__Url=http://0.0.0.0:5000
             # Connectionstring for the database
             - ConnectionStrings__DefaultConnection=server=mssql;uid=sa;pwd=THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL;database=Deemixrr;pooling=true
             # Hangfire dashboard
@@ -31,7 +31,7 @@ services:
             - PUID=1234
             # Needed for reverseproxy
             - VIRTUAL_HOST=deemixrr.YOURDOMAIN.COM
-            - VIRTUAL_PORT=5555
+            - VIRTUAL_PORT=5000
             - LETSENCRYPT_HOST=deemixrr.YOURDOMAIN.COM
             - LETSENCRYPT_EMAIL=YOUREMAILADDRESS
         depends_on:
