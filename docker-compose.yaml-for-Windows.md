@@ -46,5 +46,5 @@ services:
             - ACCEPT_EULA=Y
         volumes:
             # Persist the db files
-            - C:\Software\deemixrr\mssql-data:/var/opt/mssql
+            - C:\Software\deemixrr\mssql-data:/var/opt/mssql/data
 ```
