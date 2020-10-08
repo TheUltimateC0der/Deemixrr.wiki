@@ -15,7 +15,7 @@ This guide assumes you have docker and docker-compose already installed on your 
    3. For Cloudbox use [[docker-compose.yaml for Cloudbox|docker-compose.yaml for Cloudbox]]
 
 3. Replace the placeholders in your `docker-compose.yaml`
-   1. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure
+   1. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure (at least 8 characters of which at least 3 of these 4 categories: uppercase letters, lowercase letters, numbers and non-alphanumeric symbols)
    2. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE` and replace it with something more secure
    3. Additional for CloudBox Only:
       1. Search and replace both instances of `YOURDOMAIN.COM` with your Cloudflare domain name
