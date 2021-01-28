@@ -27,6 +27,7 @@ This guide assumes you have docker and docker-compose already installed on your 
       2. Linux
          1. Search and replace `/opt/deemixrr` with the dir you created at step 1
          2. Search and replace `/mnt/unionfs/Media/Audio` with the dir where your music files should be stored
+   5. Update your Cron jobs: Use [crontab.guru](https://crontab.guru/#0/2_*_*_*_*) or another tool to help you create the schedule for the 2 jobs listed under the deemixrr environment variables section.
 
 4. Create your deemix files. We use the `deemix-config` subdir you created earlier
    1. Create your [[config.json|config.json file]] file in the `deemix-config` subdir
