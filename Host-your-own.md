@@ -63,3 +63,14 @@ This guide assumes you have docker and docker-compose already installed on your 
 
 ### You successfully added your first artist to the queue. Give deemixrr some time, and voila it starts downloading.
 ### 💰 I would appreciate your donation. Just a single $ makes a difference. You can donate here: https://github.com/sponsors/TheUltimateC0der 💰
+
+# Troubleshooting Tip
+If you get TLS/SSL Certificate errors when trying to access the website, open up your `docker-compose.yaml` file and change line 4 from
+```
+image: theultimatecoder/deemixrr:latest
+```
+to 
+```
+image: theultimatecoder/deemixrr:nightly
+```
+This solution was discussed in Issue #5
