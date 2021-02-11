@@ -12,7 +12,6 @@ This guide assumes you have docker and docker-compose already installed on your 
 2. Create your `docker-compose.yaml` in the folder you created
    1. For Windows use [[docker-compose.yaml for Windows|docker-compose.yaml for Windows]]
    2. For Linux use [[docker-compose.yaml for Linux|docker-compose.yaml for Linux]]
-   3. For Cloudbox use [[docker-compose.yaml for Cloudbox|docker-compose.yaml for Cloudbox]]
 
 3. Replace the placeholders in your `docker-compose.yaml`
    1. Search for `THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL` and replace it with something more secure (at least 8 characters of which at least 3 of these 4 categories: uppercase letters, lowercase letters, numbers and non-alphanumeric symbols)
@@ -30,7 +29,7 @@ This guide assumes you have docker and docker-compose already installed on your 
    5. Update your Cron jobs: Use [crontab.guru](https://crontab.guru/#0/2_*_*_*_*) or another tool to help you create the schedule for the 2 jobs listed under the deemixrr environment variables section.
 
 4. Create your deemix files. We use the `deemix-config` subdir you created earlier
-   1. Create your [[config.json|config.json file]] file in the `deemix-config` subdir
+   1. Create your [[config.json|config.json]] file in the `deemix-config` subdir
    2. Login to Deezer, and copy the content of the cookie named `arl`
    3. Create a file with the name `.arl` in the `deemix-config` subdir and paste the content of your arl cookie into it
    4. Save both files
@@ -45,7 +44,7 @@ This guide assumes you have docker and docker-compose already installed on your 
    4. Restart both of the above containers starting with `deemixrr_mssql_1`
 
 7. Register yourself
-   1. Open up your browser, and go to `http://{YOUR_SERVERS_IP}:5555` or `http://deemixrr.YOURDOMAIN.COM` if using CloudBox (Remember to create the A Record in your Cloudflare control panel)
+   1. Open up your browser, and go to `http://{YOUR_SERVERS_IP}:5000`
    2. Type in your E-Mail and a SECURE password
    3. Submit the form
 
