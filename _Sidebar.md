@@ -1,8 +1,8 @@
 ## [[Home]] ##
 
 ## Host your own ##
-1. [[Cloudbox|Cloudbox install]]
-1. [[Custom|Custom install]]
+1. [[Cloudbox|Cloudbox installation]]
+1. [[Custom|Custom installation]]
 
 ## docker-compose.yaml ##
 1. [[Linux|docker compose.yaml for Linux]]
