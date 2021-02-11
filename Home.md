@@ -6,7 +6,7 @@ So generally speaking, deemixrr is like [[lidarr|https://github.com/lidarr/Lidar
 deemixrr automatically keeps monitored artists and playlists up to date by polling the deezer api periodically for new releases of your monitored artists and playlists. If there is a new release, deemixrr triggers the build in deemix installation with the proper parameters to download the new release.
 
 # How to install this ?
-You can either install it via [[Cloudbox|Cloudbox]], or you can do a custom install by using the instructions available [[here|Custom installation]]
+You can either install it via [[Cloudbox|Cloudbox installation]], or you can do a custom install by using the instructions available [[here|Custom installation]]
 
 If you want to implement this for other *one click seedbox* installers, it would be nice to include this into the wiki!
 
