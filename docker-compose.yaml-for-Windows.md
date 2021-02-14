@@ -7,8 +7,6 @@ services:
         image: theultimatecoder/deemixrr:latest
         environment:
             - Kestrel__EndPoints__Http__Url=http://0.0.0.0:5555
-            # Connectionstring for the database
-            - ConnectionStrings__DefaultConnection=server=mssql;uid=sa;pwd=THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL;database=Deemixrr;pooling=true
             # Hangfire dashboard
             - Hangfire__DashboardPath=/autoloaderjobs
             - Hangfire__Password=THIS-IS-A-NOT-SECURE-PASSWORD-HANGFIRE
@@ -32,19 +30,9 @@ services:
         ports:
             #remove this if you use something like nginx reverse-proxy
             - 5555:5555
-        depends_on:
-            - mssql
         volumes:
             # Mount the deemix config files
             - C:\Software\deemixrr\deemix-config:/config/.config/deemix
             # Mount your media folder
             - C:\Music:/mnt/unionfs
-    mssql:
-        image: microsoft/mssql-server-linux:latest
-        environment:
-            - SA_PASSWORD=THIS-IS-A-NOT-SECURE-PASSWORD-MSSQL
-            - ACCEPT_EULA=Y
-        volumes:
-            # Persist the db files
-            - C:\Software\deemixrr\mssql-data:/var/opt/mssql/data
 ```
