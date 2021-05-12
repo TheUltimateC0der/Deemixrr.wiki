@@ -4,7 +4,7 @@
 version: '3'
 services:
     deemixrr:
-        image: theultimatecoder/deemixrr:latest
+        image: theultimatecoder/deemixrr:nightly
         environment:
             - Kestrel__EndPoints__Http__Url=http://0.0.0.0:5555
             # Hangfire dashboard
