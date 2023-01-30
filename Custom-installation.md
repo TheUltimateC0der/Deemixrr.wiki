@@ -44,7 +44,7 @@ This guide assumes you have docker and docker-compose already installed on your 
    4. Restart both of the above containers starting with `deemixrr_mssql_1`
 
 7. Register yourself
-   1. Open up your browser, and go to `http://{YOUR_SERVERS_IP}:5000`
+   1. Open up your browser, and go to `http://{YOUR_SERVERS_IP}:5555`
    2. Type in your E-Mail and a SECURE password
    3. Submit the form
 
