@@ -1,4 +1,4 @@
-# What is deexmirr
+# What is deemixrr
 deemixrr is basically a self-hosted WebUI that utilizes deemix'es capability to process commands via the command line in order to download content from deezer.com.
 
 So generally speaking, deemixrr is like [[lidarr|https://github.com/lidarr/Lidarr]] with functionality specifically designed for deezer.com.
